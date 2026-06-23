@@ -1,0 +1,19 @@
+{
+  "name": "sptrans-proxy",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "start:gtfs": "node server-gtfs.js",
+    "dev:gtfs": "node --watch server-gtfs.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "axios-cookiejar-support": "^4.0.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "tough-cookie": "^4.1.4"
+  }
+}
